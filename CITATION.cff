@@ -1,0 +1,64 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
+type: software
+
+title: epic
+version: "0.5.0"
+date-released: "2026-10-11"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, USA"
+
+repository-code: "https://github.com/applied-python/epic"
+url: "https://github.com/applied-python/epic"
+license: MIT
+
+abstract: |
+  Guide to Professional Python repository.
+  Includes recommended practices for project structure, dependency management, quality gates, and documentation.
+  Emphasizes modern uv-based workflows for environment setup, project initialization, and daily development.
+  Serves as a professional template for data analytics and data science projects.
+
+keywords:
+  - data-analytics
+  - python
+  - professional-workflows
+  - project-template
+  - developer-tools
+  - logging
+  - education
+  - teaching
+  - learning
+  - practitioners
+  - computer-science-education
+  - data-analytics-education
+  - professional-python
+  - src-layout
+  - ci-cd
+  - github-actions
+  - reproducible-workflows
+  - software-quality
+  - professional-practice
+  - git
+  - github
+  - prek
+  - open-source
+  - uv
+  - ruff
+  - zensical
+  - hatchling
+  - ty
+  - machine-setup
+  - project-setup
+  - development-workflow

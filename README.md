@@ -1,0 +1,242 @@
+# Applied Python: EPIC Workflows
+
+<!-- README opening order
+
+1. Title
+2. Project specific links, eg. Docs Site
+3. Standard tooling badges: Python / uv / CI / License / Links / Dependabot
+4. One-line positioning statement
+5. Hosted documentation link
+6. Requirements
+7. Developer / Updating the Documentation
+8. Resources
+9. Citation
+10. License
+-->
+
+[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://applied-python.github.io/epic/)
+[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/applied-python/epic/blob/main/pyproject.toml)
+[![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
+[![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
+[![CI Status](https://github.com/applied-python/epic/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/ci-python-zensical.yml)
+[![Deploy Docs](https://github.com/applied-python/epic/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/deploy-zensical-ga-ai.yml)
+[![Check Links](https://github.com/applied-python/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/links.yml)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/epic/security)
+
+> Reusable professional Python workflows,
+> setup guidance, and troubleshooting
+> for course and project repositories.
+
+<!--
+REQ: Title, badges, and positioning statement appear before anything else.
+WHY: README opens with exactly one page title, credibility signals,
+then a concise scope statement.
+-->
+
+## Professional Python Guide
+
+For best results, consult the detailed instructions in this
+[**guide**](https://applied-python.github.io/epic/).
+Instructions are provided for all major operating systems and assume no prior experience.
+
+## Overview and Scope
+
+This repository is a
+**central reference guide for reusable professional Python workflows**.
+Setup instructions, routine development processes, troubleshooting,
+rationale, and supporting details are provided here so
+individual project repositories can focus on project-specific work.
+
+A professional environment enables more time for the work that matters.
+
+## Requirements
+
+No setup is required to view or use the
+[guide](https://applied-python.github.io/epic/).
+
+## Key Files
+
+- `docs/` (folder with Markdown files)
+- `zensical.toml` (in the root project folder): scroll to end for the `nav` section.
+
+If curious about the supporting files, see
+[this explainer site](https://pup-pack.github.io/professional-python-project-explainer/).
+
+## Developers and Maintainers
+
+This is a reference site.
+Most people do not need this running on their machine.
+The following steps are for developers and maintainers of this guide.
+
+## Command Reference
+
+The commands below are used in the workflow guide above.
+They are provided here for convenience.
+Follow the guide for the **full instructions**.
+
+### Set Up Machine
+
+- Complete [Setup](https://applied-python.github.io/setup/)
+  to **set up a machine** and create a non-cloud-synced
+  `Repos` folder for development.
+
+### Clone and Open in VS Code
+
+Open a machine terminal in your `Repos` folder,
+change directory (cd) into the new folder,
+and run `code .` to open only this project in VS Code:
+
+```shell
+git clone https://github.com/applied-python/epic
+
+cd epic
+code .
+```
+
+When VS Code opens, accept the Extension Recommendations
+(click **`Install All`** or similar when asked).
+
+### Manage Environment
+
+Set up a local project Python environment (managed by `uv`)
+and align VS Code with it.
+
+Use VS Code menu option `Terminal` / `New Terminal` to open a **VS Code terminal**
+in the root project folder.
+Copy each command, paste into your terminal, and hit ENTER,
+to run each command one at a time.
+
+```shell
+uv self update
+uv python install
+uv lock --upgrade
+uv sync
+uv audit
+```
+
+If asked: "We noticed a new environment has been created.
+Do you want to select it for the workspace folder?" Click **"Yes"**.
+If successful, you'll see a new `.venv` folder appear in the root project folder.
+
+### Install and Run Git Hooks (Automated Checks)
+
+Install and run git hooks (twice if necessary as shown below):
+
+```shell
+# set up git hooks
+uvx prek install --force
+uvx prek update --freeze --cooldown-days 7
+
+# run git hooks to check all files
+git add -A
+uvx prek run --all-files
+
+# repeat if changes were made (try the UP ARROW)
+git add -A
+uvx prek run --all-files
+```
+
+### Run Common Chores (Automated Helpers)
+
+Use modern tools to format code, lint code (check for common improvements),
+verify correct typing, run tests that verify functions are still
+behaving as expected, and build the project docs.
+
+```shell
+uv run ruff check . --fix
+uv run ruff format .
+
+uv run ty check
+uv run python -m pytest
+uv run python -m zensical build
+```
+
+### Daily Workflow (Working With Python Project Code)
+
+Have only one project open in a VS Code window.
+Open a VS Code terminal (menu: `Terminal` / `New Terminal`) and run:
+
+```shell
+git pull
+```
+
+While editing project code and docs, repeat the commands above to
+run files, check them, and rebuild docs as needed.
+
+Save progress frequently.
+Some tools may make changes;
+you may need to **re-run git `add` and `commit`**
+to ensure everything gets committed before pushing.
+
+```shell
+git add -A
+git commit -m "your message here"
+git push -u origin main
+```
+
+### Adding Google Analytics Page Views
+
+```text
+src/pro_analytics_02/build_analytics.py
+    reads the current academic block
+    reads the estimated enrollment
+    requests all /epic/ page metrics
+    writes docs/assets/data/view-analytics.json
+
+docs/javascript/view-analytics.js (added to zensical.toml)
+    reads window.location.pathname
+    finds that path in view-analytics.json
+    inserts the counts at the bottom of the current page
+```
+
+[View Current Stats](https://applied-python.github.io/epic/assets/data/view-analytics.json?x=1)
+
+## Optional: Add Google Analytics (Page View Data)
+
+To add page view data, see [SET-UP-GOOGLE-ANALYTICS](./SET-UP-GOOGLE-ANALYTICS.md).
+
+To view generated data, see the published
+[view-analytics.json](https://applied-python.github.io/epic/assets/data/view-analytics.json).
+
+## Optional: Add Integrated AI Assistant
+
+To add an integrated AI assistant,
+see [SET-UP-INTEGRATED-AI](./SET-UP-INTEGRATED-AI.md).
+
+## Annotations
+
+[.annotations/annotations.md](./.annotations/annotations.md)
+
+<!--
+WHY: Keep decision rationale close to code and configuration.
+-->
+
+## Authority Manifest
+
+[.accountability/surfaces.toml](./.accountability/surfaces.toml)
+
+<!--
+WHY: Define the accountable surfaces.
+-->
+
+## Citation
+
+[CITATION.cff](./CITATION.cff)
+
+<!--
+WHY: Support correct citation and attribution.
+-->
+
+## Documentation
+
+[Documentation (The Guide)](https://applied-python.github.io/epic/)
+
+## License
+
+[MIT](./LICENSE)
+
+<!--
+WHY: Provide terms of reuse and limits of liability.
+-->

@@ -1,0 +1,109 @@
+# ============================================================
+# pyproject.toml (Python project configuration)
+# ============================================================
+# Updated: 2026-10-11
+#
+# REQ: All Python src/ projects SHOULD include pyproject.toml.
+# WHAT: Defines project identity, dependencies, and build configuration.
+# WHY: Keeps Python project metadata and package requirements together.
+# CUSTOM: Update project identity, dependencies, and package paths.
+
+# ============================================================
+# === SECTION: PROJECT IDENTITY ===
+# ============================================================
+
+[project]
+name = "epic" # CUSTOM: Update (distribution name; use lowercase + dashes).
+readme = "README.md"
+requires-python = ">=3.15"
+dynamic = ["version"]
+description = "Professional Python for Analytics."
+license-files = ["LICENSE"]
+
+# ============================================================
+# === SECTION: PROJECT RUNTIME DEPENDENCIES ===
+# ============================================================
+
+dependencies = [
+    # REQ.DEPS: External packages used by the project code.
+    "datafun-toolkit", # WHY: Provides professional Python utilities for privacy-preserving logging.
+    "google-analytics-data>=0.23.0",
+    "tzdata>=2026.5",
+]
+
+# ============================================================
+# === SECTION: DEVELOPMENT AND DOCUMENTATION DEPENDENCIES ===
+# ============================================================
+# These packages support developing, testing, and documenting the project.
+# They are not required to execute the project code.
+
+[dependency-groups]
+# WHY: Development and documentation tools support maintaining, validating,
+#      and documenting the project without becoming runtime dependencies.
+
+dev = [
+    # REQ.DEV.DEPS: Standard tools for Python development and validation.
+    "pytest",     # WHY: Run automated tests.
+    "pytest-cov", # WHY: Measure and report test coverage.
+    "ruff",       # WHY: Lint and format Python code.
+    "ty",         # WHY: Check Python types using static analysis.
+]
+
+docs = [
+    # REQ.DOCS.DEPS: Standard tools for generating project documentation.
+    "Markdown",            # WHY: Support Markdown processing for guide assistant context.
+    "pymdown-extensions",  # WHY: Expand shared Markdown snippets for guide assistant context.
+    "mkdocstrings[python]", # WHY: Generate API documentation from Python docstrings.
+    "zensical",             # WHY: Build the project documentation website.
+]
+
+# ============================================================
+# === SECTION: TOOL CONFIGURATION ===
+# ============================================================
+
+# === UV (PYTHON ENVIRONMENT AND DEPENDENCY MANAGEMENT) ===
+
+[tool.uv]
+# WHY: Install all dependency groups with the canonical uv sync.
+default-groups = "all"
+
+# WHY: Allow time for newly published dependency releases to be evaluated.
+exclude-newer = "7 days"
+
+# ============================================================
+# === SECTION: BUILD SYSTEM ===
+# ============================================================
+#
+# WHAT: Defines how the project's Python package is built and installed.
+# WHY: Hatchling enables uv to install the local src/ package so
+#      Python modules and tests can import project code consistently.
+# REQ: All importable project code MUST live under src/.
+# CUSTOM: Match the package directory under src/ exactly.
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling", "hatch-vcs"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pro_analytics_02"] # CUSTOM: Adjust as needed to match the actual package directory under src/.
+
+# ============================================================
+# === SECTION: BUILD SYSTEM DYNAMIC TAGS ===
+# ===========================================================
+
+[tool.hatch.build.hooks.vcs]
+# WHY: Writes computed version into src/*/_version.py at build time.
+# CUSTOM: Must match src/ folders.
+version-file = "src/pro_analytics_02/_version.py"
+
+[tool.hatch.version]
+# Used when no git tags present (fresh clone, CI). Keep in sync with CITATION.cff.
+fallback-version = "0.5.0"
+# WHY: Version derived from git tags at build time.
+source = "vcs"
+tag-pattern = "^(?:v)?(?P<version>\\d+\\.\\d+\\.\\d+)$"
+
+[tool.hatch.version.raw-options]
+# WHY: Allow hatch-vcs to find the Git root when built from a subdirectory,
+# temporary build directory, or isolated build env.
+search_parent_directories = true
