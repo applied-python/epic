@@ -7,13 +7,13 @@ import os
 from pathlib import Path
 from typing import TypedDict
 
-from pro_analytics_02.view_analytics.base_academic_blocks import (
+from epic.view_analytics.base_academic_blocks import (
     get_current_block,
     get_estimated_students,
     get_today,
     load_blocks,
 )
-from pro_analytics_02.view_analytics.base_ga4_client import (
+from epic.view_analytics.base_ga4_client import (
     PageMetrics,
     fetch_page_analytics,
 )

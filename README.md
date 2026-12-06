@@ -177,7 +177,7 @@ git push -u origin main
 ### Adding Google Analytics Page Views
 
 ```text
-src/pro_analytics_02/build_analytics.py
+src/epic/build_analytics.py
     reads the current academic block
     reads the estimated enrollment
     requests all /epic/ page metrics

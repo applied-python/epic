@@ -13,7 +13,7 @@ from google.analytics.data_v1beta.types import (
 )
 import pytest
 
-from pro_analytics_02.view_analytics.base_ga4_client import (
+from epic.view_analytics.base_ga4_client import (
     build_page_report_request,
     fetch_page_analytics,
     parse_page_report_response,

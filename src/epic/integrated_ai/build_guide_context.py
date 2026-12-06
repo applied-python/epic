@@ -1,11 +1,11 @@
 # ============================================================
-# src/pro_analytics_02/integrated_ai/build_guide_context.py
+# src/epic/integrated_ai/build_guide_context.py
 # ============================================================
 # WHAT: Build documentation context for the guide assistant.
 # WHY: Make guide content available to the browser as static JSON.
 #
 # Run from the repository root:
-#   uv run python -m pro_analytics_02.integrated_ai.build_guide_context
+#   uv run python -m epic.integrated_ai.build_guide_context
 
 """Build the guide assistant's documentation context."""
 

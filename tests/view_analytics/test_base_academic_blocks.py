@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from pro_analytics_02.view_analytics.base_academic_blocks import (
+from epic.view_analytics.base_academic_blocks import (
     AcademicBlock,
     get_current_block,
     get_display_block,

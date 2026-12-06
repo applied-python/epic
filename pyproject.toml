@@ -1,22 +1,30 @@
 # ============================================================
-# pyproject.toml (Python project configuration)
+# pyproject.toml
 # ============================================================
-# Updated: 2026-10-11
-#
-# REQ: All Python src/ projects SHOULD include pyproject.toml.
-# WHAT: Defines project identity, dependencies, and build configuration.
-# WHY: Keeps Python project metadata and package requirements together.
-# CUSTOM: Update project identity, dependencies, and package paths.
+# Updated 2026-11-19 to follow Python packaging best practices.
+# See: https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
+# Validate:
+# uvx --with packaging validate-pyproject pyproject.toml
 
 # ============================================================
-# === SECTION: PROJECT IDENTITY ===
+# === PROJECT ===
 # ============================================================
+# Standard [project] field order:
+# 1. Identity:     name, version (or dynamic), description, readme
+# 2. Attribution:  requires-python, license-files, authors
+# 3. Discovery:    keywords, classifiers
+# 4. Runtime:      dependencies, optional-dependencies
 
 [project]
+
+# === 1. PROJECT IDENTITY ===
+
 name = "epic" # CUSTOM: Update (distribution name; use lowercase + dashes).
-readme = "README.md"
-requires-python = ">=3.15"
 dynamic = ["version"]
+readme = "README.md"
+
+# === 2. PROJECT ATTRIBUTION ===
+requires-python = ">=3.15"
 description = "Professional Python for Analytics."
 license-files = ["LICENSE"]
 
@@ -85,7 +93,7 @@ build-backend = "hatchling.build"
 requires = ["hatchling", "hatch-vcs"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/pro_analytics_02"] # CUSTOM: Adjust as needed to match the actual package directory under src/.
+packages = ["src/epic"] # CUSTOM: Adjust as needed to match the actual package directory under src/.
 
 # ============================================================
 # === SECTION: BUILD SYSTEM DYNAMIC TAGS ===
@@ -94,7 +102,7 @@ packages = ["src/pro_analytics_02"] # CUSTOM: Adjust as needed to match the actu
 [tool.hatch.build.hooks.vcs]
 # WHY: Writes computed version into src/*/_version.py at build time.
 # CUSTOM: Must match src/ folders.
-version-file = "src/pro_analytics_02/_version.py"
+version-file = "src/epic/_version.py"
 
 [tool.hatch.version]
 # Used when no git tags present (fresh clone, CI). Keep in sync with CITATION.cff.

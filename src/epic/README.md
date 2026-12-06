@@ -5,14 +5,15 @@ In the src folder, create a folder for the project package.
 ## Folder Naming Conventions
 
 Follow Python conventions and name folders with lowercase letters and underscores.
-For example: `pro_analytics_02`
+For example: `vikings_2026_analytics`
 
 It is part of Python weirdness that, when published,
 folders that use UNDERSCORES are typically converted
 to DASHES on package indexes like PyPI.
 
-- So a src/ folder named:  `pro_analytics_02`
-- Becomes a package named: `epic`
+- So a src/ folder named:  `vikings_2026_analytics` (underscores)
+- Becomes a package named: `vikings-2026-analytics` (dashes)
+- Often kept in a repo named: `vikings-2026-analytics` (dashes)
 
 ## Make it a Package
 
