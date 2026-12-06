@@ -25,9 +25,8 @@
 [![Check Links](https://github.com/applied-python/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/epic/security)
 
-> Reusable professional Python workflows,
-> setup guidance, and troubleshooting
-> for course and project repositories.
+> Reusable EPIC workflows
+> for professional Python projects.
 
 <!--
 REQ: Title, badges, and positioning statement appear before anything else.
@@ -35,21 +34,20 @@ WHY: README opens with exactly one page title, credibility signals,
 then a concise scope statement.
 -->
 
-## Professional Python Guide
+## EPIC Workflows
 
 For best results, consult the detailed instructions in this
-[**guide**](https://applied-python.github.io/epic/).
+[**EPIC guide**](https://applied-python.github.io/epic/).
 Instructions are provided for all major operating systems and assume no prior experience.
 
 ## Overview and Scope
 
 This repository is a
-**central reference guide for reusable professional Python workflows**.
-Setup instructions, routine development processes, troubleshooting,
+**central reference guide for reusable workflows**
+for professional Python projects.
+Getting a project running, routine development processes, troubleshooting,
 rationale, and supporting details are provided here so
-individual project repositories can focus on project-specific work.
-
-A professional environment enables more time for the work that matters.
+individual projects can focus on project-specific work.
 
 ## Requirements
 
