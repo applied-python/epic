@@ -73,9 +73,9 @@ for code. -->
 
 <div class="ap-hero-text">
   <p class="ap-kicker">Applied Python</p>
-  <h1>Explore. Perform. Implement. Communicate.</h1>
-  <p class="ap-lede">Start by exploring an existing project,
-  modify it, apply it to your custom problem, and publish your results.</p>
+  <h1>EPIC Workflows.</h1>
+  <p class="ap-lede">Explore an existing project, perform a first modification,
+  implement your custom project, and communicate results professionally.</p>
 </div>
 
 <button type="button" class="ap-animation-toggle" hidden>Pause animation</button>
