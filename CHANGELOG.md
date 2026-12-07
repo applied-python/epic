@@ -11,17 +11,28 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
-- updated analytics to display during breaks also
-- updated workflows to support creation of new analytics projects
-- Removed links to Google Gemini Notebooks (previously NotebookLM).
-
 ---
 
 ## [0.1.0] - 2026-12-06
 
+Initial release.
+Replaces the workflow guides in pro-analytics-02.
+
 ### Added
 
-- initial versioned release
+- EPIC Workflows: Explore Existing Project, Perform First Modification, Implement Custom Project, and Communicate Professionally.
+- Task-based pages with verification checklists and an operating system picker.
+- Workflows that support creating new analytics projects.
+- View analytics, also displayed during breaks.
+- Optional marimo notebook publishing in the docs deploy workflow.
+
+### Changed
+
+- Ruff and Markdown lint settings simplified.
+
+### Removed
+
+- Links to Google Gemini Notebooks (previously NotebookLM).
 
 ---
 
