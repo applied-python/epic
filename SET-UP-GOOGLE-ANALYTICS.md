@@ -29,6 +29,26 @@ Configure these GitHub Actions repository variables:
 These values are identifiers, not secrets.
 This integration requires no GitHub Actions repository secret.
 
+### Option: Configuring Multiple Organizations
+
+If owner has multiple organizations, Open
+[Google Cloud / Services](https://console.cloud.google.com/iam-admin/serviceaccounts).
+See something like:
+
+```text
+Providers
+Status
+ GitHub Actions github-actions 1
+ GitHub Actions github OIDC   with add provider or + create pool? EDIT
+```
+
+Click Edit and for Attribute conditions, try something like this with the
+list of organizations.
+
+```text
+assertion.repository_owner in ['denisecase', 'applied-python'] && ...
+```
+
 ## Google Analytics Links
 
 - [analytics](https://developers.google.com/analytics) - learn
