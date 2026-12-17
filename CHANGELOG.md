@@ -66,9 +66,8 @@ uv self update
 # Recommended on Windows: Keep git current
 git update-git-for-windows
 
-# Update GitHub Actions and pin all action references to immutable SHAs.
-# Run once per workflow folder (this repo and every template layer).
-uvx gha-tools autoupdate --pin=all -s specific --write .github/workflows
+# Update GitHub Actions and pin all action references to specific vx.y.z immutable SHAs.
+uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
 
 # Then audit every workflow folder for security findings
 uvx zizmor@latest .github/ ALL/.github/ ALL-PY/.github/ ALL-PY-SRC/.github/ ALL-PY-SRC-PYPI/.github/ templates/workflows/
