@@ -117,7 +117,7 @@ git push origin :refs/tags/vX.Z.Y
 
 ## Links
 
-[Unreleased]: https://github.com/applied-python/epic/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/applied-python/epic/releases/tag/v0.1.0
+[Unreleased]: https://github.com/professional-analytics/epic/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/professional-analytics/epic/releases/tag/v0.1.0
 
 <!-- markdownlint-enable MD024 -->

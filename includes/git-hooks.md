@@ -35,7 +35,7 @@ If the checks changed any files, run the last two commands again
 3. If you are still stuck, ask for help.
    Include your operating system, the step you are on,
    the exact error text, and a
-   [screenshot](https://applied-python.github.io/setup/help/taking-screenshots/).
+   [screenshot](https://professional-analytics.github.io/setup/help/taking-screenshots/).
 
 </details>
 

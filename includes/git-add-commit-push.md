@@ -78,7 +78,7 @@ Check the email address Git is using for this repository:
 git config --show-origin --get user.email
 ```
 
-Follow [Configure Git](https://applied-python.github.io/setup/configure-git/)
+Follow [Configure Git](https://professional-analytics.github.io/setup/configure-git/)
 to find and configure your GitHub noreply email address.
 
 If this repository still uses the wrong address,

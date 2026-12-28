@@ -68,7 +68,7 @@ type and choose **Developer: Reload Window**.
 <summary>If this step fails</summary>
 
 - **uv: command not found:** close and reopen VS Code.
-  If it still fails, repeat [Setup: Verify](https://applied-python.github.io/setup/verify/).
+  If it still fails, repeat [Setup: Verify](https://professional-analytics.github.io/setup/verify/).
 - **A package fails to install:** read the last lines of the error,
   delete the **.venv** folder, and run **uv sync** again.
 - **Windows reports "An Application Control policy has blocked this file":**

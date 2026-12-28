@@ -72,7 +72,7 @@ for code. -->
 </svg>
 
 <div class="ap-hero-text">
-  <p class="ap-kicker">Applied Python</p>
+  <p class="ap-kicker">Professional Analytics</p>
   <h1>EPIC Workflows.</h1>
   <p class="ap-lede">Explore an existing project, perform a first modification,
   implement your custom project, and communicate results professionally.</p>
@@ -115,7 +115,7 @@ mark it done only after every item passes.
 ## Before you start
 
 - **Set up your computer.**
-  Complete [Setup](https://applied-python.github.io/setup/) first.
+  Complete [Setup](https://professional-analytics.github.io/setup/) first.
 - **Use a uv-managed Python project with a README.md.**
   These workflows rely on the project's README.md for its commands.
 - **Copy and paste commands** rather than retyping them.
@@ -124,6 +124,6 @@ mark it done only after every item passes.
 ## Feedback
 
 Ask questions in
-[GitHub Discussions](https://github.com/applied-python/epic/discussions)
+[GitHub Discussions](https://github.com/professional-analytics/epic/discussions)
 or open a
-[GitHub Issue](https://github.com/applied-python/epic/issues).
+[GitHub Issue](https://github.com/professional-analytics/epic/issues).

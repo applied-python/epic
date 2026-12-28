@@ -52,10 +52,10 @@
 # ============================================================
 
 [project]
-site_name = "Applied Python | EPIC"
-site_url = "https://applied-python.github.io/epic/"
-repo_url = "https://github.com/applied-python/epic"
-repo_name = "applied-python/epic"
+site_name = "Professional Analytics | EPIC"
+site_url = "https://professional-analytics.github.io/epic/"
+repo_url = "https://github.com/professional-analytics/epic"
+repo_name = "professional-analytics/epic"
 site_description = "EPIC Workflows. Explore an existing project, perform a first modification, implement your custom project, and communicate results professionally."
 docs_dir = "docs" # source directory for documentation markdown files
 site_dir = "site" # output directory for generated site (ignored by Git; not in repo)
@@ -66,10 +66,10 @@ edit_uri = "edit/main/docs/" # "Edit this page" links (GitHub)
 # ============================================================
 extra_css = [
     "stylesheets/extra.css",
-    "stylesheets/applied-python.css",
+    "stylesheets/professional-analytics.css",
 ]
 extra_javascript = [
-    "javascripts/applied-python.js", # CUSTOM: adds shared animation controls for Applied Python documentation.
+    "javascripts/professional-analytics.js", # CUSTOM: adds shared animation controls for Professional Analytics documentation.
     "javascripts/read-aloud.js", # CUSTOM: adds optional Read Aloud functionality to pages.
     "javascripts/concept-quiz.js", # CUSTOM: adds optional Concept Quiz functionality to pages.
     "javascripts/view-analytics.js", # CUSTOM: adds optional View Analytics functionality to pages.
@@ -137,18 +137,18 @@ nav = [
 [project.extra.analytics]
 # WHY: Configure Google Analytics for the documentation site.
 # analytics.google.com
-# Account name	= applied-python.github.io
-# Property name	= Applied Python
+# Account name	= professional-analytics.github.io
+# Property name	= Professional Analytics
 # Reporting time zone = United States / Chicago Time
 # Industry = Computers & Electronics
 # Currency = USD
 # Platform	= Web
-# Website URL = https://applied-python.github.io
-# Stream name = Applied Python Web
+# Website URL = https://professional-analytics.github.io
+# Stream name = Professional Analytics Web
 # DO NOT CREATE A TAG. CLOSE AND YOU WILL SEE
 #    Measurement ID = G-YV5GSEDP3R
 #    Stream ID = 16487748399
-# Now go to Google Analytics for https://applied-python.github.io
+# Now go to Google Analytics for https://professional-analytics.github.io
 # Go to Admin → Property → Property details → Property ID
 # Property ID = 567566166
 provider = "google"
@@ -157,7 +157,7 @@ property = "G-YV5GSEDP3R" # Use the Measurement ID from the Google Analytics web
 [project.extra]
 # WHY: Social links provide easy access to project repositories and profiles.
 social = [
-    {icon = "fontawesome/brands/github", link = "https://github.com/applied-python/epic" },
+    {icon = "fontawesome/brands/github", link = "https://github.com/professional-analytics/epic" },
 ]
 
 [project.markdown_extensions]

@@ -1,4 +1,4 @@
-# Applied Python: EPIC Workflows
+# Professional Analytics: EPIC Workflows
 
 <!-- README opening order
 
@@ -14,16 +14,16 @@
 10. License
 -->
 
-[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://applied-python.github.io/epic/)
-[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/applied-python/epic/blob/main/pyproject.toml)
+[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://professional-analytics.github.io/epic/)
+[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/professional-analytics/epic/blob/main/pyproject.toml)
 [![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
 [![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
-[![CI Status](https://github.com/applied-python/epic/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/ci-python-zensical.yml)
-[![Deploy Docs](https://github.com/applied-python/epic/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/deploy-zensical-ga-ai.yml)
-[![Check Links](https://github.com/applied-python/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/epic/actions/workflows/links.yml)
-[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/epic/security)
+[![CI Status](https://github.com/professional-analytics/epic/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/ci-python-zensical.yml)
+[![Deploy Docs](https://github.com/professional-analytics/epic/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/deploy-zensical-ga-ai.yml)
+[![Check Links](https://github.com/professional-analytics/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/links.yml)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/epic/security)
 
 > Reusable EPIC workflows
 > for professional Python projects.
@@ -37,7 +37,7 @@ then a concise scope statement.
 ## EPIC Workflows
 
 For best results, consult the detailed instructions in this
-[**EPIC guide**](https://applied-python.github.io/epic/).
+[**EPIC guide**](https://professional-analytics.github.io/epic/).
 Instructions are provided for all major operating systems and assume no prior experience.
 
 ## Overview and Scope
@@ -52,7 +52,7 @@ individual projects can focus on project-specific work.
 ## Requirements
 
 No setup is required to view or use the
-[guide](https://applied-python.github.io/epic/).
+[guide](https://professional-analytics.github.io/epic/).
 
 ## Key Files
 
@@ -76,7 +76,7 @@ Follow the guide for the **full instructions**.
 
 ### Set Up Machine
 
-- Complete [Setup](https://applied-python.github.io/setup/)
+- Complete [Setup](https://professional-analytics.github.io/setup/)
   to **set up a machine** and create a non-cloud-synced
   `Repos` folder for development.
 
@@ -87,7 +87,7 @@ change directory (cd) into the new folder,
 and run `code .` to open only this project in VS Code:
 
 ```shell
-git clone https://github.com/applied-python/epic
+git clone https://github.com/professional-analytics/epic
 
 cd epic
 code .
@@ -189,14 +189,14 @@ docs/javascript/view-analytics.js (added to zensical.toml)
     inserts the counts at the bottom of the current page
 ```
 
-[View Current Stats](https://applied-python.github.io/epic/assets/data/view-analytics.json?x=1)
+[View Current Stats](https://professional-analytics.github.io/epic/assets/data/view-analytics.json?x=1)
 
 ## Optional: Add Google Analytics (Page View Data)
 
 To add page view data, see [SET-UP-GOOGLE-ANALYTICS](./SET-UP-GOOGLE-ANALYTICS.md).
 
 To view generated data, see the published
-[view-analytics.json](https://applied-python.github.io/epic/assets/data/view-analytics.json).
+[view-analytics.json](https://professional-analytics.github.io/epic/assets/data/view-analytics.json).
 
 ## Optional: Add Integrated AI Assistant
 
@@ -229,7 +229,7 @@ WHY: Support correct citation and attribution.
 
 ## Documentation
 
-[Documentation (The Guide)](https://applied-python.github.io/epic/)
+[Documentation (The Guide)](https://professional-analytics.github.io/epic/)
 
 ## License
 

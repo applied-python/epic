@@ -20,7 +20,7 @@ compatibility_date = "2026-09-01"
 GEMINI_MODEL = "gemini-3.6-flash"
 
 # Only these origins may call the worker (CORS + a 403 gate).
-ALLOWED_ORIGINS = "https://applied-python.github.io,http://localhost:8000"
+ALLOWED_ORIGINS = "https://professional-analytics.github.io,http://localhost:8000"
 
 # Guardrails that keep a public endpoint from draining your free quota.
 MAX_QUESTION_CHARS = "1000"

@@ -9,6 +9,6 @@
 ## Record the Baseline
 
 Note the key results, or take a
-[screenshot](https://applied-python.github.io/setup/help/taking-screenshots/).
+[screenshot](https://professional-analytics.github.io/setup/help/taking-screenshots/).
 This is the baseline: your own copy should match it,
 and your technical modification is compared against it.
