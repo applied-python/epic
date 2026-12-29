@@ -123,5 +123,7 @@ mark it done only after every item passes.
 
 ## Feedback
 
-Ask questions or report problems in a
+Ask questions in
+[GitHub Discussions](https://github.com/orgs/professional-analytics/discussions)
+or open a
 [GitHub Issue](https://github.com/professional-analytics/epic/issues).
