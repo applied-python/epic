@@ -25,6 +25,7 @@
 [![Check Links](https://github.com/professional-analytics/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/epic/security)
 [![CodeQL](https://github.com/professional-analytics/epic/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/professional-analytics/epic/actions/workflows/github-code-scanning/codeql)
+
 <!--
 [![Snyk Security](https://snyk.io/test/github/professional-analytics/epic/badge.svg)](https://snyk.io/test/github/professional-analytics/epic)
 -->
@@ -197,7 +198,7 @@ docs/javascript/view-analytics.js (added to zensical.toml)
 
 ## Optional: Add Google Analytics (Page View Data)
 
-To add page view data, see [SET-UP-GOOGLE-ANALYTICS](./SET-UP-GOOGLE-ANALYTICS.md).
+To add page view data, see [SET-UP-GOOGLE-ANALYTICS](<[./SET-UP-GOOGLE-ANALYTICS.md](https://github.com/professional-analytics/.github/blob/main/SET-UP-GOOGLE-ANALYTICS.md)>).
 
 To view generated data, see the published
 [view-analytics.json](https://professional-analytics.github.io/epic/assets/data/view-analytics.json).
@@ -205,31 +206,19 @@ To view generated data, see the published
 ## Optional: Add Integrated AI Assistant
 
 To add an integrated AI assistant,
-see [SET-UP-INTEGRATED-AI](./SET-UP-INTEGRATED-AI.md).
+see [SET-UP-INTEGRATED-AI](<[./SET-UP-INTEGRATED-AI.md](https://github.com/professional-analytics/.github/blob/main/SET-UP-INTEGRATED-AI.md)>).
 
 ## Annotations
 
 [.annotations/annotations.md](./.annotations/annotations.md)
 
-<!--
-WHY: Keep decision rationale close to code and configuration.
--->
-
 ## Authority Manifest
 
 [.accountability/surfaces.toml](./.accountability/surfaces.toml)
 
-<!--
-WHY: Define the accountable surfaces.
--->
-
 ## Citation
 
 [CITATION.cff](./CITATION.cff)
-
-<!--
-WHY: Support correct citation and attribution.
--->
 
 ## Documentation
 
@@ -238,7 +227,3 @@ WHY: Support correct citation and attribution.
 ## License
 
 [MIT](./LICENSE)
-
-<!--
-WHY: Provide terms of reuse and limits of liability.
--->
