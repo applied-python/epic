@@ -57,9 +57,9 @@ uv run python -c "import sys; print(sys.executable)"
 2. Type and choose **Python: Select Interpreter**.
 3. Choose the interpreter inside the project's **.venv** folder.
 
-![Choose Python: Select Interpreter](../images/Python-Select-Interpreter.png)
+![Choose Python: Select Interpreter](images/Python-Select-Interpreter.png)
 
-![Choose recommended local .venv](../images/Python-Recommended-Local-Dot-venv.png)
+![Choose recommended local .venv](images/Python-Recommended-Local-Dot-venv.png)
 
 Then choose **View > Command Palette** again,
 type and choose **Developer: Reload Window**.
@@ -68,11 +68,11 @@ type and choose **Developer: Reload Window**.
 <summary>If this step fails</summary>
 
 - **uv: command not found:** close and reopen VS Code.
-  If it still fails, repeat [Setup: Verify](https://professional-analytics.github.io/setup/verify/).
+  If it still fails, repeat [Setup](https://professional-analytics.github.io/setup/).
 - **A package fails to install:** read the last lines of the error,
   delete the **.venv** folder, and run **uv sync** again.
 - **Windows reports "An Application Control policy has blocked this file":**
-  see [Windows Smart App Control](../known-issues/windows-smart-app-control.md).
+  see [Windows Smart App Control](https://professional-analytics.github.io/epic/known-issues/windows-smart-app-control/).
 
 </details>
 

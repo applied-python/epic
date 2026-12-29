@@ -24,7 +24,7 @@ If a chart or window opens, close it so the program can finish.
 If something fails, read the error starting from the last lines.
 They usually name the file and line.
 On Windows, "An Application Control policy has blocked this file" is a
-[known issue](../known-issues/windows-smart-app-control.md).
+[known issue](https://professional-analytics.github.io/epic/known-issues/windows-smart-app-control/).
 
 ## Verification
 

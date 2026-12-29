@@ -17,16 +17,16 @@ for code. -->
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-  <defs>
-    <filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
+<defs>
+<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="3" result="blur"/>
+<feMerge>
+<feMergeNode in="blur"/>
+<feMergeNode in="blur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
 
   <g class="ap-links">
     <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
@@ -123,7 +123,5 @@ mark it done only after every item passes.
 
 ## Feedback
 
-Ask questions in
-[GitHub Discussions](https://github.com/professional-analytics/epic/discussions)
-or open a
+Ask questions or report problems in a
 [GitHub Issue](https://github.com/professional-analytics/epic/issues).

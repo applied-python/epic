@@ -12,6 +12,6 @@ if ((Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\CI\Policy -ErrorAct
 
 Paste it again in each new terminal.
 If Python is still blocked, see
-[Windows Smart App Control](../known-issues/windows-smart-app-control.md).
+[Windows Smart App Control](https://professional-analytics.github.io/epic/known-issues/windows-smart-app-control/).
 
 </div>
