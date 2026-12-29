@@ -24,6 +24,10 @@
 [![Deploy Docs](https://github.com/professional-analytics/epic/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/deploy-zensical-ga-ai.yml)
 [![Check Links](https://github.com/professional-analytics/epic/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/epic/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/epic/security)
+[![CodeQL](https://github.com/professional-analytics/epic/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/professional-analytics/epic/actions/workflows/github-code-scanning/codeql)
+<!--
+[![Snyk Security](https://snyk.io/test/github/professional-analytics/epic/badge.svg)](https://snyk.io/test/github/professional-analytics/epic)
+-->
 
 > Reusable EPIC workflows
 > for professional Python projects.
