@@ -1,10 +1,22 @@
 # ============================================================
 # pyproject.toml
 # ============================================================
-# Updated 2026-11-19 to follow Python packaging best practices.
+# Updated 2026-12-05 to follow Python packaging best practices.
 # See: https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
 # Validate:
 # uvx --with packaging validate-pyproject pyproject.toml
+
+# ============================================================
+# === BUILD SYSTEM ===
+# ============================================================
+# REQ: A build system MUST be declared for package discovery and publishing.
+# REQ: All importable code MUST live under src/.
+# WHY src/ layout: Prevents accidental imports from the repo root and ensures
+# consistent behavior across IDEs, tests, CI, and PyPI.
+
+[build-system]
+requires = ["hatch-vcs", "hatchling"]
+build-backend = "hatchling.build"
 
 # ============================================================
 # === PROJECT ===
@@ -14,104 +26,132 @@
 # 2. Attribution:  requires-python, license-files, authors
 # 3. Discovery:    keywords, classifiers
 # 4. Runtime:      dependencies, optional-dependencies
+# 5. Links:        urls.*
+# 6. Entry points: scripts.*
 
 [project]
 
 # === 1. PROJECT IDENTITY ===
-
-name = "epic" # CUSTOM: Update (distribution name; use lowercase + dashes).
+name = "epic"
+# CUSTOM: Update (distribution name; use lowercase + dashes).
 dynamic = ["version"]
+description = "Professional Python for Analytics."
 readme = "README.md"
 
 # === 2. PROJECT ATTRIBUTION ===
 requires-python = ">=3.15"
-description = "Professional Python for Analytics."
+license = "MIT"
 license-files = ["LICENSE"]
+authors = [{ name = "Denise Case" }]
 
-# ============================================================
-# === SECTION: PROJECT RUNTIME DEPENDENCIES ===
-# ============================================================
+# === 3. PROJECT DISCOVERY ===
+keywords = [
+    "professional-analytics",
+    "professional-python",
+    "machine-setup",
+    "development-environment",
+    "developer-tools",
+    "cross-platform",
+    "education",
+    "reproducibility",
+    "git",
+    "github",
+    "vscode",
+    "uv",
+    "zensical",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Documentation",
+    "Topic :: Education",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
 
+# === 4. PROJECT RUNTIME ===
+# REQ: Keep runtime dependencies minimal and focused on essential functionality.
 dependencies = [
-    # REQ.DEPS: External packages used by the project code.
-    "datafun-toolkit", # WHY: Provides professional Python utilities for privacy-preserving logging.
+    "datafun-toolkit",               # WHY: Provides professional Python utilities for privacy-preserving logging.
     "google-analytics-data>=0.23.0",
     "tzdata>=2026.5",
 ]
 
+# === 5. PROJECT URLS ===
+urls.Changelog = "https://github.com/professional-analytics/epic/blob/main/CHANGELOG.md"
+urls.Documentation = "https://professional-analytics.github.io/epic/"
+urls.Homepage = "https://github.com/professional-analytics/epic"
+urls.Issues = "https://github.com/professional-analytics/epic/issues"
+urls.Repository = "https://github.com/professional-analytics/epic"
+
+# === 6. PROJECT SCRIPTS ===
+# Enables running the CLI with uvx
+# OBS: This project does not expose a command-line entry point.
+
 # ============================================================
-# === SECTION: DEVELOPMENT AND DOCUMENTATION DEPENDENCIES ===
+# === DEPENDENCY GROUPS ===
 # ============================================================
-# These packages support developing, testing, and documenting the project.
-# They are not required to execute the project code.
 
 [dependency-groups]
-# WHY: Development and documentation tools support maintaining, validating,
-#      and documenting the project without becoming runtime dependencies.
-
+# WHY: Development dependencies support maintaining and validating the project
+# but are not runtime dependencies or optional features of the published package.
 dev = [
-    # REQ.DEV.DEPS: Standard tools for Python development and validation.
-    "pytest",     # WHY: Run automated tests.
-    "pytest-cov", # WHY: Measure and report test coverage.
-    "ruff",       # WHY: Lint and format Python code.
-    "ty",         # WHY: Check Python types using static analysis.
+    # REQ: External packages used for linting, testing, type checking, etc.
+    "pytest",     # WHY: Test framework for unit and integration tests.
+    "pytest-cov", # WHY: Test coverage reporting for quality metrics and CI gating.
+    "ruff",       # WHY: Fast linting and formatting for Python code.
+    "ty",         # WHY: Type checking for static analysis and type safety.
 ]
-
 docs = [
-    # REQ.DOCS.DEPS: Standard tools for generating project documentation.
-    "Markdown",            # WHY: Support Markdown processing for guide assistant context.
-    "pymdown-extensions",  # WHY: Expand shared Markdown snippets for guide assistant context.
-    "mkdocstrings[python]", # WHY: Generate API documentation from Python docstrings.
-    "zensical",             # WHY: Build the project documentation website.
+    # REQ: External packages used to generate project documentation.
+    "Markdown",             # WHY: Support Markdown processing for guide assistant context.
+    "pymdown-extensions",   # WHY: Expand shared Markdown snippets for guide assistant context.
+    "mkdocstrings[python]", # WHY: Auto-generate API docs from docstrings.
+    "zensical",
 ]
 
 # ============================================================
-# === SECTION: TOOL CONFIGURATION ===
+# === TOOLS ===
 # ============================================================
 
-# === UV (PYTHON ENVIRONMENT AND DEPENDENCY MANAGEMENT) ===
+# === TOOL: HATCH BUILD TOOL ===
+#
+[tool.hatch]
+# WHY: Version is derived from git tags at build time.
+version.source = "vcs"
+# Used when no git tags are present. Keep in sync with CITATION.cff.
+version.fallback-version = "0.2.0"
+# WHY: Allow hatch-vcs to find the Git root from isolated build contexts.
+version.raw-options.search_parent_directories = true
+version.tag-pattern = "^(?:v)?(?P<version>\\d+\\.\\d+\\.\\d+)$"
+
+# WHY: Writes computed version into src/*/_version.py at build time.
+build.hooks.vcs.version-file = "src/epic/_version.py"
+build.targets.wheel.packages = ["src/epic"]
+build.targets.sdist.include = [
+    "src/epic",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "LICENSE",
+    "pyproject.toml",
+    "README.md",
+]
+
+# === TOOL: UV ===
 
 [tool.uv]
-# WHY: Install all dependency groups with the canonical uv sync.
+# WHY: Install all dependency groups defined by this repository by default.
+# This keeps the canonical setup command identical across project types while
+# allowing each repository to declare only the tooling it actually needs.
 default-groups = "all"
 
 # WHY: Allow time for newly published dependency releases to be evaluated.
 exclude-newer = "7 days"
-
-# ============================================================
-# === SECTION: BUILD SYSTEM ===
-# ============================================================
-#
-# WHAT: Defines how the project's Python package is built and installed.
-# WHY: Hatchling enables uv to install the local src/ package so
-#      Python modules and tests can import project code consistently.
-# REQ: All importable project code MUST live under src/.
-# CUSTOM: Match the package directory under src/ exactly.
-
-[build-system]
-build-backend = "hatchling.build"
-requires = ["hatchling", "hatch-vcs"]
-
-[tool.hatch.build.targets.wheel]
-packages = ["src/epic"] # CUSTOM: Adjust as needed to match the actual package directory under src/.
-
-# ============================================================
-# === SECTION: BUILD SYSTEM DYNAMIC TAGS ===
-# ===========================================================
-
-[tool.hatch.build.hooks.vcs]
-# WHY: Writes computed version into src/*/_version.py at build time.
-# CUSTOM: Must match src/ folders.
-version-file = "src/epic/_version.py"
-
-[tool.hatch.version]
-# Used when no git tags present (fresh clone, CI). Keep in sync with CITATION.cff.
-fallback-version = "0.5.0"
-# WHY: Version derived from git tags at build time.
-source = "vcs"
-tag-pattern = "^(?:v)?(?P<version>\\d+\\.\\d+\\.\\d+)$"
-
-[tool.hatch.version.raw-options]
-# WHY: Allow hatch-vcs to find the Git root when built from a subdirectory,
-# temporary build directory, or isolated build env.
-search_parent_directories = true
