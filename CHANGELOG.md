@@ -55,36 +55,41 @@ Follow these steps exactly when creating a new release.
 1.2. `pyproject.toml` - update `version`
 1.3. `CHANGELOG.md`: add section, move unreleased entries, update links
 
-### Task 2. Update and Validate
+### Task 2. Set Up & Validate
 
-Run each command from the repository root.
+Recommended on Windows. Keep tools updated and check Markdown (requires extra tooling).
 
 ```shell
-# Recommended: Keep uv current
-uv self update
-
-# Recommended on Windows: Keep git current
 git update-git-for-windows
-
-# Update GitHub Actions and pin all action references to specific vx.y.z immutable SHAs.
-uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
-
-# Then audit every workflow folder for security findings
-uvx zizmor@latest .github/ ALL/.github/ ALL-PY/.github/ ALL-PY-SRC/.github/ ALL-PY-SRC-PYPI/.github/ templates/workflows/
-# one informational/ignored and some suppressed are still fine
-
-# Validate CITATION
-uvx cffconvert --validate
-
-# Recommended, requires Node.js
+uv self update
+uvx pup-clean@latest
+uvx pup-clean@latest --delete
 npx markdownlint-cli2 --fix
+
+# check complexity; no output is good C or below is good
+uvx radon cc src -s -a -n C
+uvx radon cc src -s -a
+uvx radon mi src -s
 ```
 
+Required. Update GitHub Actions and
+pin all action references to specific vx.y.z SHAs.
+Then audit the resulting GitHub configuration
+for security findings.
+Informational/ignored and some suppressed are fine.
+
 ```shell
-# Get situated, if Windows
-.\sit.ps1
-# Get situated, if Mac/linux
-bash sit.sh
+uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
+uvx zizmor@latest .github/
+```
+
+Always last. Get situated for release.
+If Mac/linux, use `bash sit.sh`.
+
+```shell
+./sit.ps1
+uvx cffconvert --validate
+uvx --with packaging validate-pyproject pyproject.toml
 ```
 
 Recommended. Check docs. CTRL+c to quit.
@@ -93,7 +98,7 @@ Recommended. Check docs. CTRL+c to quit.
 uv run python -m zensical serve
 ```
 
-### Task 4. Commit, push, tag
+### Task 3. Commit, push, tag
 
 ```shell
 git add -A
