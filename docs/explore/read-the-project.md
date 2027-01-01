@@ -71,3 +71,15 @@ and the settings for its tools.
 --8<-- "learn-more.md"
 
 </details>
+
+<details markdown>
+<summary>Why is the code in a src folder?</summary>
+
+Keeping the code in **src/** separates it from the tests, data, and documentation.
+When you run **uv sync**, the project itself is installed into **.venv**,
+just like the other packages it uses.
+That is how commands and tests can find the code by name.
+
+--8<-- "learn-more.md"
+
+</details>
