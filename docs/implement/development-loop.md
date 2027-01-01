@@ -41,3 +41,14 @@ Also run any other checks or tests listed in README.md.
 ## 4. Save
 
 --8<-- "git-add-commit-push.md"
+
+<details markdown>
+<summary>Why can't Python find my package?</summary>
+
+If Python reports **ModuleNotFoundError**, it cannot find a package.
+The usual reasons are that the package is not listed in **pyproject.toml**,
+or that **uv sync** has not been run since it was added.
+
+--8<-- "learn-more.md"
+
+</details>

@@ -60,3 +60,14 @@ Common ones:
 - [ ] You can explain the purpose of the project.
 - [ ] You can describe how it is organized.
 - [ ] You know the command that runs it.
+
+<details markdown>
+<summary>What is pyproject.toml?</summary>
+
+**pyproject.toml** describes the whole project in one file:
+its name, the Python version it needs, the packages it uses,
+and the settings for its tools.
+
+--8<-- "learn-more.md"
+
+</details>

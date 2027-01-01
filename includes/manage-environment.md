@@ -81,3 +81,24 @@ type and choose **Developer: Reload Window**.
 - [ ] The project has a **.venv** folder.
 - [ ] The Python path above is inside **.venv**.
 - [ ] VS Code uses the **.venv** interpreter without warnings.
+
+<details markdown>
+<summary>What is this .venv folder?</summary>
+
+**.venv** is a private folder of Python packages for this project only.
+It keeps this project separate from every other project,
+and **uv sync** can rebuild it at any time.
+
+--8<-- "learn-more.md"
+
+</details>
+
+<details markdown>
+<summary>What is uv.lock?</summary>
+
+**uv.lock** records the exact version of every package,
+so everyone who runs the project gets the same ones.
+
+--8<-- "learn-more.md"
+
+</details>
