@@ -3,58 +3,83 @@
 use two asterisks instead of backticks
 for code. -->
 
-## Save to GitHub
+--8<-- "open-vscode-terminal.md"
 
-In a VS Code terminal in the project root,
-paste one command at a time.
-Replace **your message here** with what changed and why,
-keeping the double quotes:
+Paste one command at a time.
+
+Check which repository you are working in:
+
+```shell
+git remote -v
+```
+
+The origin URLs should point to your GitHub repository,
+not the original project.
+
+Check which files you changed:
+
+```shell
+git status
+```
+
+Review the listed files.
+Do not commit secrets, private data, environment folders,
+unexpected files, or very large files.
+
+Stage your changes:
 
 ```shell
 git add .
+```
+
+Check what will be committed:
+
+```shell
+git status
+```
+
+If everything is correct, commit your changes.
+Paste this, but **do not press Enter yet**:
+
+```shell
 git commit -m "your message here"
+```
+
+1. Press the **Left Arrow** key once to move before the closing quote.
+2. Use **Backspace** to delete **your message here**, keeping both quotes.
+3. Type what changed and why.
+4. Press <span class="ap-os" data-os="windows linux">**Enter**</span><span class="ap-os" data-os="mac">**Return**</span>.
+
+After the commit succeeds, send it to GitHub:
+
+```shell
 git push -u origin main
 ```
 
-- **git add .** stages every change, including deleted files.
+If **git status** showed a branch other than **main**,
+use that branch's name instead.
+
+- **git add .** stages changes, including deleted files.
 - **git commit** records the staged changes with your message.
 - **git push** sends the commit to GitHub.
 
 After the first push, **git push** alone is enough.
 
 <details markdown>
-<summary>If the commit stops or fails</summary>
+<summary>If GitHub asks you to sign in</summary>
 
-Git hooks run when you commit.
-If they **changed files**, run **git add .** and the same
-**git commit** command again.
-If they **report errors**, read the message, fix the problem, and try again.
+Your Git name and email identify your commits
+but do not sign you in to GitHub.
+
+If a browser sign-in prompt appears, follow it using your GitHub account.
+
+If Git asks for your GitHub password or authentication fails,
+see [Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git).
+
+Do not enter your GitHub account password as a Git terminal password.
+Never save access tokens in your project files.
 
 </details>
-
-<!-- markdownlint-disable-file MD041 -->
-<!-- On a page that could be read aloud,
-use two asterisks instead of backticks
-for code. -->
-
-## Save to GitHub
-
-In a VS Code terminal in the project root,
-paste one command at a time.
-Replace **your message here** with what changed and why,
-keeping the double quotes:
-
-```shell
-git add .
-git commit -m "your message here"
-git push -u origin main
-```
-
-- **git add .** stages every change, including deleted files.
-- **git commit** records the staged changes with your message.
-- **git push** sends the commit to GitHub.
-
-After the first push, **git push** alone is enough.
 
 <details markdown>
 <summary>If the commit stops or fails</summary>
@@ -111,10 +136,4 @@ Do not force-push or rewrite previously published commits.
 
 - [ ] The push finishes without an error.
 - [ ] Your commit message appears under **Commits** on GitHub.
-- [ ] After a few minutes, the **Actions** tab shows green checks (if the project uses Actions).
-
-## Verification
-
-- [ ] The push finishes without an error.
-- [ ] Your commit message appears under **Commits** on GitHub.
-- [ ] After a few minutes, the **Actions** tab shows green checks (if the project uses Actions).
+- [ ] After a few minutes, the **Actions** tab shows green checks for your new commit (if the project uses Actions).

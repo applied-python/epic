@@ -8,7 +8,11 @@ for code. -->
 
 > Repeat after every change: change, run, check, save.
 
+Open only your project folder in VS Code.
 Use the commands in the project's **README.md**.
+Save edited files before running commands.
+
+--8<-- "open-vscode-terminal.md"
 
 --8<-- "windows-sac-guard.md"
 
@@ -28,10 +32,13 @@ Run the project with the command in README.md.
 
 ## 3. Check
 
-Run the project's checks:
+Run the project's checks, one command at a time:
 
 ```shell
 git add .
+```
+
+```shell
 uvx prek run --all-files
 ```
 

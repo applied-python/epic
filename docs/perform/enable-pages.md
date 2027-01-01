@@ -12,9 +12,6 @@ Skip this step if the repository has no **docs/** folder.
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 4. Click **Code** (top left) to return to the repository.
 
-If you forked the repository, also open the **Actions** tab
-and click the button to enable workflows.
-
 ## Verification
 
 - [ ] **Settings > Pages > Source** shows **GitHub Actions**.

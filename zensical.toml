@@ -124,6 +124,11 @@ nav = [
         { "3. Update GitHub About" = "communicate/update-github-about.md" },
     ] },
 
+    { "Resources" = [
+        { "Suggested datasets: continuous intelligence" = "reference/datasets/cintel.md" },
+        { "Run Jupyter notebooks" = "tools/run-jupyter-notebook.md" },
+    ] },
+
     { "Known Issues" = [
         { "Windows Smart App Control" = "known-issues/windows-smart-app-control.md" },
     ] },

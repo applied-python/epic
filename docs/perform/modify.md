@@ -10,7 +10,8 @@ for code. -->
 
 ## 1. Choose One Small Change
 
-If the project's README suggests modifications, choose one of those.
+If **docs/project-instructions.md** or **README.md** suggests modifications,
+choose one of those.
 Otherwise, change one setting, input, calculation, or output label.
 
 Change **only one thing**,
@@ -24,12 +25,17 @@ Write one sentence:
 
 ## 3. Make the Change
 
-Edit the file in VS Code, then check that Git sees only that change:
+Edit the file in VS Code and save it.
+
+--8<-- "open-vscode-terminal.md"
+
+Check which files you changed:
 
 ```shell
 git status
-git diff
 ```
+
+Check that Git lists the file you changed.
 
 ## 4. Run and Compare
 
@@ -42,13 +48,12 @@ Run the project the same way as the baseline and compare.
 - **An error:** read it from the last lines; it names the file and line.
 
 <details markdown>
-<summary>To undo everything since the last commit</summary>
+<summary>To undo an unsuccessful change</summary>
 
-```shell
-git restore .
-```
+In VS Code, use **Edit > Undo**, save the file,
+and run the project again.
 
-This discards all uncommitted changes and returns to the last saved version.
+If you are unsure how to recover, ask for help.
 
 </details>
 
@@ -60,6 +65,6 @@ They become part of your project documentation later.
 
 ## 6. Save to GitHub
 
---8<-- "git-add-commit-push.md"
+Suggested commit message: **Change x to see y**
 
-Suggested message: **Change x to see y**
+--8<-- "git-add-commit-push.md"

@@ -4,6 +4,9 @@
 
 > Choose a new problem that the same techniques can address.
 
+If **docs/project-instructions.md** gives you a problem, use it.
+Otherwise, choose your own.
+
 Start small.
 A focused question you can answer is better than a large one you cannot.
 

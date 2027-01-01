@@ -29,5 +29,5 @@ Click **Save changes**.
 ## Verification
 
 - [ ] The latest Actions run passed.
-- [ ] The published site loads and the chart displays.
+- [ ] The published site loads and any images display.
 - [ ] About shows a description, the website link, and topics.

@@ -20,6 +20,9 @@ Open the repository on GitHub and scroll down to **README.md**.
 - What problem does it address?
 - How is it run?
 
+If the project has **docs/project-instructions.md**, read it, too.
+It explains what to do with this project.
+
 ## 2. Check the About Section
 
 On the right side of the repository page, the **About** section

@@ -8,7 +8,7 @@ for code. -->
 > then change one thing and see what happens.
 
 The modification may break something. That is expected.
-Git keeps the last saved version, so you can always go back.
+Git keeps the last committed version, so you can always go back.
 
 ## Steps
 

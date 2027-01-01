@@ -8,10 +8,9 @@ If something breaks, the **.venv** folder can be deleted and created again.
 
 ## 1. Open a VS Code Terminal
 
-In VS Code, choose **Terminal > New Terminal**.
-If **Terminal** is not visible, click the three dots (**...**).
+--8<-- "open-vscode-terminal.md"
 
-Check that the terminal is in the project root:
+List (ls) the folder contents to check that you are in the project root:
 
 ```shell
 ls
@@ -25,11 +24,14 @@ If not, open the project folder itself in VS Code
 
 --8<-- "windows-sac-guard.md"
 
-Paste each command and press
+Paste each command, one at a time, and press
 <span class="ap-os" data-os="windows linux">**Enter**</span><span class="ap-os" data-os="mac">**Return**</span>:
 
 ```shell
 uv python install
+```
+
+```shell
 uv sync
 ```
 
@@ -44,6 +46,9 @@ is a performance note, not an error.
 
 ## 3. Verify the Environment
 
+In the same VS Code terminal, paste this and press
+<span class="ap-os" data-os="windows linux">**Enter**</span><span class="ap-os" data-os="mac">**Return**</span>:
+
 ```shell
 uv run python -c "import sys; print(sys.executable)"
 ```
@@ -57,9 +62,9 @@ uv run python -c "import sys; print(sys.executable)"
 2. Type and choose **Python: Select Interpreter**.
 3. Choose the interpreter inside the project's **.venv** folder.
 
-![Choose Python: Select Interpreter](images/Python-Select-Interpreter.png)
+![Choose Python: Select Interpreter](../images/Python-Select-Interpreter.png)
 
-![Choose recommended local .venv](images/Python-Recommended-Local-Dot-venv.png)
+![Choose recommended local .venv](../images/Python-Recommended-Local-Dot-venv.png)
 
 Then choose **View > Command Palette** again,
 type and choose **Developer: Reload Window**.

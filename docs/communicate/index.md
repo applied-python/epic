@@ -23,6 +23,8 @@ Save each with the [development loop](../implement/development-loop.md).
 - [ ] The **Actions** tab shows all checks passing, and the docs are published.
 - [ ] The About section has a description, a link to the docs, and topics.
 - [ ] Commit messages say what changed and why.
-- [ ] No environment folders (**.venv**), caches, or generated files are committed.
+- [ ] No environment folders (**.venv**) or caches are committed.
+- [ ] Generated files are committed only when they are evidence,
+      such as charts, results, and **project.log**.
 - [ ] No secrets, private data, or very large files are committed.
 - [ ] No text remains that describes the original project instead of yours.

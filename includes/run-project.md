@@ -10,10 +10,16 @@ Only run code from sources you trust.
 
 ## 2. Run It
 
-Paste each command into the VS Code terminal and press
+--8<-- "open-vscode-terminal.md"
+
+Paste each command, one at a time, and press
 <span class="ap-os" data-os="windows linux">**Enter**</span><span class="ap-os" data-os="mac">**Return**</span>.
 
-If a chart or window opens, close it so the program can finish.
+If a chart window opens, examine the results before closing it.
+For a program that continues running, follow the README's
+instructions for stopping it, or press **Ctrl** + **C** in the terminal.
+
+Wait for the terminal prompt to return before running another command.
 
 ## 3. Check the Results
 

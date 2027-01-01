@@ -10,12 +10,19 @@ Skip this step if the project root has no **prek.toml** file.
 
 ## 1. Install the Hooks and Run the Checks
 
-In a VS Code terminal in the project root,
-paste one command at a time:
+--8<-- "open-vscode-terminal.md"
+
+Paste one command at a time:
 
 ```shell
 uvx prek install --force
+```
+
+```shell
 git add .
+```
+
+```shell
 uvx prek run --all-files
 ```
 

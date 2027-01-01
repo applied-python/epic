@@ -25,10 +25,17 @@ Choose a check that fits and record what it showed. For example:
 Run a second time. The results should match,
 or vary only as the method expects (for example, with randomness).
 
-## 4. Save a Chart
+## 4. Save the Evidence
 
-Save at least one chart that supports a result,
-with a title, labeled axes, and units where they apply.
+Save evidence that supports a result,
+such as a chart, a table, or program output.
+Give each chart a title, labeled axes, and units where they apply.
+
+If the project creates a **project.log** file, commit it, too.
+The log is important evidence that your project ran and worked.
+Projects that use **privacy-logger** keep private details,
+such as full folder paths, out of the standard log entries.
+Read the log before you commit it.
 
 ## 5. Save to GitHub
 
@@ -41,4 +48,4 @@ Suggested message: **Verify results for my problem**
 - [ ] The project runs end to end on your problem.
 - [ ] A correctness check was done and recorded.
 - [ ] A second run gave the same (or expected) results.
-- [ ] At least one labeled chart is saved and committed.
+- [ ] Evidence for at least one result is saved and committed.
