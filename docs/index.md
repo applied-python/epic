@@ -33,7 +33,7 @@ for code. -->
 </svg>
 
 <div class="ap-hero-text">
-  <p class="ap-kicker">Professional Analytics</p>
+  <p class="ap-kicker"><a href="https://github.com/professional-analytics">Professional Analytics</a></p>
   <h1>EPIC Workflows.</h1>
   <p class="ap-lede">Explore an existing project, perform a first modification,
   implement your custom project, and communicate results professionally.</p>
