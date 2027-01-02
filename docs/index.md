@@ -11,63 +11,24 @@ for code. -->
 
 <div class="ap-hero">
 
-<svg class="ap-network"
-     viewBox="0 0 1200 220"
-     preserveAspectRatio="xMaxYMid slice"
+<!-- Four rising columns, E P I C, then a trend line. -->
+<svg class="ap-art"
+     viewBox="340 6 312 162"
+     preserveAspectRatio="xMaxYMid meet"
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-<defs>
-<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-<feGaussianBlur stdDeviation="3" result="blur"/>
-<feMerge>
-<feMergeNode in="blur"/>
-<feMergeNode in="blur"/>
-<feMergeNode in="SourceGraphic"/>
-</feMerge>
-</filter>
-</defs>
-
-  <g class="ap-links">
-    <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path d="M560 40 L640 120 L700 190"/>
-    <path d="M720 60 L800 160 L900 210"/>
-    <path d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path d="M800 160 L860 90"/>
-    <path d="M1060 80 L1120 180"/>
-    <path d="M700 190 L800 160"/>
-    <path d="M640 120 L720 60"/>
-  </g>
-
-  <g class="ap-pulses" filter="url(#ap-glow)">
-    <path pathLength="100" style="--d: 7s; --t: 0s"
-          d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path pathLength="100" style="--d: 9s; --t: -3s"
-          d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path pathLength="100" style="--d: 6s; --t: -1.5s"
-          d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path pathLength="100" style="--d: 5s; --t: -4s"
-          d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path pathLength="100" style="--d: 4s; --t: -2s"
-          d="M720 60 L800 160 L900 210"/>
-  </g>
-
-  <g class="ap-nodes">
-    <circle cx="560" cy="40" r="2.5"/>
-    <circle cx="640" cy="120" r="2.5"/>
-    <circle cx="720" cy="60" r="2.5"/>
-    <circle cx="800" cy="160" r="2.5"/>
-    <circle cx="860" cy="90" r="2.5"/>
-    <circle cx="940" cy="30" r="2.5"/>
-    <circle cx="980" cy="150" r="2.5"/>
-    <circle cx="1060" cy="80" r="2.5"/>
-    <circle cx="1120" cy="180" r="2.5"/>
-    <circle cx="1160" cy="40" r="2.5"/>
-    <circle cx="700" cy="190" r="2.5"/>
-    <circle cx="600" cy="200" r="2.5"/>
-    <circle cx="1020" cy="20" r="2.5"/>
+  <g class="ap-cycle">
+    <path class="ap-draw" style="--s: 1" pathLength="100" d="M380 146 H648"/>
+    <rect class="ap-bar" style="--s: 5" x="396" y="110" width="42" height="36" rx="2" fill="var(--ap-c1)"/>
+    <text class="ap-show" style="--s: 10" x="417" y="162">E</text>
+    <rect class="ap-bar" style="--s: 15" x="458" y="86" width="42" height="60" rx="2" fill="var(--ap-c2)"/>
+    <text class="ap-show" style="--s: 20" x="479" y="162">P</text>
+    <rect class="ap-bar" style="--s: 25" x="520" y="62" width="42" height="84" rx="2" fill="var(--ap-c3)"/>
+    <text class="ap-show" style="--s: 30" x="541" y="162">I</text>
+    <rect class="ap-bar" style="--s: 35" x="582" y="38" width="42" height="108" rx="2" fill="var(--ap-c4)"/>
+    <text class="ap-show" style="--s: 40" x="603" y="162">C</text>
+    <path class="ap-draw ap-trend" style="--s: 50" pathLength="100" d="M417 96 L479 72 L541 48 L603 24"/>
   </g>
 </svg>
 
