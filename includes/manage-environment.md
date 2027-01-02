@@ -62,9 +62,12 @@ uv run python -c "import sys; print(sys.executable)"
 2. Type and choose **Python: Select Interpreter**.
 3. Choose the interpreter inside the project's **.venv** folder.
 
-![Choose Python: Select Interpreter](../images/Python-Select-Interpreter.png)
+<!-- WHY: Images in includes/ must use full URLs to work in
+both the link checker and the Zensical docs. -->
 
-![Choose recommended local .venv](../images/Python-Recommended-Local-Dot-venv.png)
+![Choose Python: Select Interpreter](https://professional-analytics.github.io/epic/images/Python-Select-Interpreter.png)
+
+![Choose recommended local .venv](https://professional-analytics.github.io/epic/images/Python-Recommended-Local-Dot-venv.png)
 
 Then choose **View > Command Palette** again,
 type and choose **Developer: Reload Window**.
